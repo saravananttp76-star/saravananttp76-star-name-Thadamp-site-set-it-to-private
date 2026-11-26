@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5WCWVGGC');</script>
+<!-- End Google Tag Manager -->
+<meta name="theme-color" content="#17181C">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trace Check — What trace does your business leave?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400..700;1,400..700&family=DM+Sans:wght@400;500;600&family=Noto+Sans+Tamil:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17181C;--paper:#F6F3EE;--raised:#ECE7DF;--verm:#E2452B;--verm-text:#C8361E;--verm-bright:#EE5A3E;--muted:#4A4A50;--rule:#D8D2C8;--dark-body:#C9C6BF}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:620px;margin:0 auto;padding:28px 20px 64px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:36px}
+.wm{display:inline-flex;align-items:baseline;font-family:'DM Sans',Arial,sans-serif;font-weight:600;font-size:20px;letter-spacing:.22em;line-height:1;color:var(--ink);text-decoration:none}.wm i{font-style:normal;color:var(--verm);letter-spacing:0}
+.kick{font-family:'DM Sans',Arial,sans-serif;font-weight:600;font-size:13px;letter-spacing:.18em;color:var(--verm-text);margin:0}
+h1{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:44px;line-height:1.05;letter-spacing:-.02em;margin:14px 0 16px}
+h2{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:28px;line-height:1.2;margin:0}
+p{line-height:1.55}
+.lead{font-size:18px;color:var(--muted);margin:0 0 28px}
+.btn{appearance:none;border:1.5px solid var(--ink);background:var(--ink);color:var(--paper);font:600 17px 'DM Sans',Arial,sans-serif;border-radius:4px;padding:16px 26px;min-height:52px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:disabled{opacity:.35;cursor:not-allowed}
+.btn:focus-visible,.opt:focus-within{outline:3px solid var(--verm);outline-offset:3px}
+.meta{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-top:22px}
+.progress{display:flex;gap:6px;margin-bottom:28px}
+.progress span{flex:1;height:44px;border-top:3px solid var(--rule);font-family:'DM Sans',Arial,sans-serif;font-weight:600;font-size:15px;padding-top:6px;color:#A09A90;text-align:center}
+.progress span.done{border-color:var(--ink);color:var(--ink)}
+.progress span.now{border-color:var(--verm);color:var(--verm-text)}
+.letter{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:96px;line-height:.9;margin:0;color:var(--ink)}
+.val{font-family:'DM Sans',Arial,sans-serif;font-weight:600;font-size:14px;letter-spacing:.16em;color:var(--verm-text);margin:12px 0 10px}
+.qta{font-family:'Noto Sans Tamil',sans-serif;font-size:16px;color:var(--muted);margin:8px 0 0}
+fieldset{border:0;padding:0;margin:24px 0 0;display:flex;flex-direction:column;gap:10px}
+legend{position:absolute;left:-9999px}
+.opt{display:flex;align-items:center;gap:14px;border:1.5px solid var(--rule);border-radius:4px;padding:14px 16px;min-height:56px;cursor:pointer;background:#FBF9F5;font-size:16px}
+.opt input{accent-color:var(--ink);width:20px;height:20px;margin:0;flex-shrink:0}
+.opt:has(input:checked){border-color:var(--ink);background:#fff}
+.nav{display:flex;justify-content:space-between;gap:12px;margin-top:28px}
+.score{display:flex;align-items:center;gap:24px;margin:20px 0 8px}
+.big{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:72px;line-height:1;color:var(--ink)}
+.bars{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin:26px 0 10px;align-items:end}
+.bar{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bar i{display:block;width:100%;background:var(--ink)}
+.bar i.low{background:var(--verm)}
+.bar b{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:18px}
+.bar small{font-size:11px;color:var(--muted);text-align:center;line-height:1.2}
+.card{background:var(--ink);color:var(--paper);padding:24px;margin:26px 0}
+.card .val{color:var(--verm-bright);margin-top:0}
+.card h2{color:var(--paper)}
+.kural{font-family:'Noto Sans Tamil',sans-serif;font-size:17px;line-height:1.7;margin:14px 0 4px;color:var(--paper)}
+.card p{margin:8px 0 0}
+label.f{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;margin-top:14px}
+label.f input{font:16px 'DM Sans',Arial,sans-serif;padding:14px;border:1.5px solid var(--rule);border-radius:4px;background:#fff;min-height:48px}
+.actions{display:flex;flex-direction:column;gap:12px;margin-top:22px}
+.small{font-size:13px;color:var(--muted)}
+.hidden{display:none}
+.card .small{color:var(--dark-body)!important}
+</style>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5WCWVGGC" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<main>
+  <div class="top">
+    <a class="wm" href="/" aria-label="THADAMO home">THADAMO<i aria-hidden="true">.</i></a>
+    <p class="kick">TRACE CHECK</p>
+  </div>
+
+  <section id="intro">
+    <p class="kick">FREE · 2 MINUTES · 7 QUESTIONS</p>
+    <h1>What trace does your business leave?</h1>
+    <p class="lead">Every experience leaves a trace in your customer's memory. Seven quick questions, one for each letter of T·H·A·D·A·M·O, show where yours is strong and the one moment to fix first.</p>
+    <button class="btn" type="button" id="start">Start the Trace Check</button>
+    <div class="meta"><span>No sign-up</span><span>Your answers stay on your phone</span><span>Built on the Thirukkural</span></div>
+  </section>
+
+  <section id="quiz" class="hidden" aria-live="polite">
+    <div class="progress" id="progress" aria-hidden="true"></div>
+    <p class="letter" id="qLetter"></p>
+    <p class="val" id="qVal"></p>
+    <h2 id="qText"></h2>
+    <p class="qta" id="qTa" lang="ta"></p>
+    <fieldset id="opts"><legend id="qLegend"></legend></fieldset>
+    <div class="nav">
+      <button class="btn ghost" type="button" id="back">Back</button>
+      <button class="btn" type="button" id="next" disabled>Next</button>
+    </div>
+  </section>
+
+  <section id="result" class="hidden" aria-live="polite">
+    <p class="kick">YOUR TRACE SCORE</p>
+    <div class="score"><span class="big" id="rScore"></span><div><h2 id="rBand"></h2><p class="small" id="rBandText" style="margin:6px 0 0"></p></div></div>
+    <div class="bars" id="bars"></div>
+    <div class="card">
+      <p class="val" id="rFocusLabel"></p>
+      <h2 id="rFocusTitle" style="color:var(--paper)"></h2>
+      <p id="rFocusTip"></p>
+      <p class="kural" id="rKural" lang="ta"></p>
+      <p class="small" id="rKuralEn"></p>
+    </div>
+    <h2>Want a person to read your trace?</h2>
+    <p class="lead" style="margin-top:10px">Book a free 30-minute trace conversation. Your score goes with your message, so we start where it matters.</p>
+    <label class="f" for="nm">Your name (optional)<input id="nm" type="text" autocomplete="name"></label>
+    <label class="f" for="biz">Your business (optional)<input id="biz" type="text" autocomplete="organization"></label>
+    <div class="actions">
+      <a class="btn" id="wa" href="#">Send my score on WhatsApp</a>
+      <button class="btn ghost" type="button" id="copy">Copy my result</button>
+      <button class="btn ghost" type="button" id="again">Take it again</button>
+    </div>
+    <p class="small" id="copied" aria-live="polite"></p>
+    <p class="small">WhatsApp: +91 99620 88288 · Email: <a href="mailto:hello@thadamo.com">hello@thadamo.com</a>. THADAMO is a creative and collaboration ecosystem in Chennai. This check is a quick self-read, not a full audit.</p>
+  </section>
+</main>
+
+<script>
+(function(){
+const Q=[
+ {L:'T',v:'TRUTH',q:'When did you last experience your own business as a customer: a call, a visit, an order?',ta:'உங்கள் தொழிலை ஒரு வாடிக்கையாளராகக் கடைசியாக எப்போது அனுபவித்தீர்கள்?',o:['This month','This year','I can’t remember','Never'],k:'423',kt:'எப்பொருள் யார்யார்வாய்க் கேட்பினும் அப்பொருள் மெய்ப்பொருள் காண்பது அறிவு',ke:'Whoever says it, wisdom is seeing the truth in it.',f:'See your business as a customer does',tip:'This week, call your own number, walk in your own door, or order online like a stranger. Note the first thing that annoys you. That is your trace today.'},
+ {L:'H',v:'HOSPITALITY',q:'How does a first-time customer feel in the first 30 seconds?',ta:'முதல் முறை வரும் வாடிக்கையாளர் முதல் 30 வினாடிகளில் எப்படி உணர்கிறார்?',o:['Welcomed and helped right away','Served politely','Left to wait or figure it out','I’m not sure'],k:'90',kt:'மோப்பக் குழையும் அனிச்சம் முகந்திரிந்து நோக்கக் குழையும் விருந்து',ke:'The anicham flower wilts when smelled; a guest wilts at a cold look.',f:'Design the first 30 seconds',tip:'Write down exactly what happens in the first 30 seconds: who greets, what they say, what the customer sees. Fix one thing in that list, and make it the same every time.'},
+ {L:'A',v:'ACT',q:'Before your last marketing spend, did you decide what it should change?',ta:'கடைசியாக விளம்பரத்துக்குச் செலவு செய்யும் முன், அது எதை மாற்ற வேண்டும் என்று முடிவு செய்தீர்களா?',o:['Yes, with a goal we measured','A goal, but we didn’t measure it','We just tried it','No plan, or no spend yet'],k:'467',kt:'எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு',ke:'Think, then act. Thinking only after acting is a fault.',f:'Decide before you spend',tip:'Before the next rupee on ads, write one sentence: “This should get ___ more ___ by ___.” If you can’t fill it, hold the spend.'},
+ {L:'D',v:'DELIVER',q:'Does the real experience match what your signboard, ads and Google profile promise?',ta:'உங்கள் பலகை, விளம்பரம், கூகுள் சுயவிவரம் சொல்வதும் உண்மை அனுபவமும் ஒன்றா?',o:['Always','Mostly','Sometimes','I haven’t checked'],k:'664',kt:'சொல்லுதல் யார்க்கும் எளிய அரியவாம் சொல்லிய வண்ணம் செயல்',ke:'Saying is easy for anyone; doing as said is hard.',f:'Close the promise gap',tip:'Put your signboard line, Google description and last ad side by side. Circle any promise your staff could not keep tomorrow. Change the promise or change the service.'},
+ {L:'A',v:'ALWAYS LEARNING',q:'How do you hear what customers really think?',ta:'வாடிக்கையாளர்கள் உண்மையில் என்ன நினைக்கிறார்கள் என்று எப்படித் தெரிந்துகொள்கிறீர்கள்?',o:['We ask regularly and act on it','We read our reviews','Only when someone complains','We don’t, really'],k:'396',kt:'தொட்டனைத் தூறும் மணற்கேணி மாந்தர்க்குக் கற்றனைத் தூறும் அறிவு',ke:'The deeper you dig a sand well, the more water; the more you learn, the more wisdom.',f:'Dig the well: ask customers',tip:'Ask five customers this week one question: “What would you tell a friend about us?” Write their exact words. Repeat monthly.'},
+ {L:'M',v:'MEMORY',q:'A week later, can a customer tell a friend one specific thing about you?',ta:'ஒரு வாரம் கழித்து, உங்களைப் பற்றி ஒரு குறிப்பிட்ட விஷயத்தை வாடிக்கையாளர் நண்பரிடம் சொல்ல முடியுமா?',o:['Yes, and everyone says the same thing','Yes, but it varies','Mostly just “good service”','I don’t know'],k:'108',kt:'நன்றி மறப்பது நன்றன்று நன்றல்லது அன்றே மறப்பது நன்று',ke:'Never forget a kindness; forget a hurt the same day.',f:'Give people one thing to remember',tip:'Pick one small moment only you do: a phrase, a gesture, a follow-up message. Do it for every customer for 30 days and listen for it coming back.'},
+ {L:'O',v:'ORIGIN',q:'Can your team say, in one line, why your business exists?',ta:'உங்கள் தொழில் ஏன் இருக்கிறது என்று உங்கள் குழு ஒரே வரியில் சொல்ல முடியுமா?',o:['Everyone says the same line','I can; my team can’t','We’d need to think about it','No'],k:'1',kt:'அகர முதல எழுத்தெல்லாம் ஆதி பகவன் முதற்றே உலகு',ke:'As A is the first of letters, the Primal One is the first of the world.',f:'Go back to your origin',tip:'Finish this line in under 15 words: “We started because ___.” Share it with your team on Monday and ask each person to say it in their own words.'}
+];
+const PTS=[3,2,1,0];
+let i=0, ans=new Array(Q.length).fill(null);
+const $=id=>document.getElementById(id);
+function show(id){['intro','quiz','result'].forEach(s=>$(s).classList.toggle('hidden',s!==id));window.scrollTo(0,0);}
+function render(){
+  const q=Q[i];
+  $('progress').innerHTML=Q.map((x,j)=>`<span class="${j<i?'done':j===i?'now':''}">${x.L}</span>`).join('');
+  $('qLetter').textContent=q.L; $('qVal').textContent=q.v+' · '+(i+1)+' OF 7';
+  $('qText').textContent=q.q; $('qTa').textContent=q.ta; $('qLegend').textContent=q.q;
+  const fs=$('opts'); fs.querySelectorAll('label').forEach(n=>n.remove());
+  q.o.forEach((t,j)=>{const l=document.createElement('label');l.className='opt';
+    const r=document.createElement('input');r.type='radio';r.name='o';r.value=j;if(ans[i]===j)r.checked=true;
+    r.addEventListener('change',()=>{ans[i]=j;$('next').disabled=false;});
+    l.appendChild(r);l.appendChild(document.createTextNode(t));fs.appendChild(l);});
+  $('next').disabled=ans[i]===null; $('next').textContent=i===Q.length-1?'See my trace':'Next';
+  $('back').style.visibility=i===0?'hidden':'visible';
+}
+function result(){
+  const s=ans.map(a=>PTS[a]); const tot=s.reduce((a,b)=>a+b,0);
+  let low=0; s.forEach((v,j)=>{if(v<s[low])low=j;});
+  $('rScore').textContent=tot+'/21';
+  const band=tot>=17?['A clear trace','People remember you for the right reasons. Now protect it as you grow.']:tot>=11?['A trace in parts','Some moments land, others leave it to chance. One fix will move you most.']:['A trace by accident','Your business leaves a trace, but nobody designed it yet. That is good news: the first fix is simple.'];
+  $('rBand').textContent=band[0]; $('rBandText').textContent=band[1];
+  $('bars').innerHTML=Q.map((q,j)=>`<div class="bar"><i class="${j===low?'low':''}" style="height:${16+s[j]*28}px"></i><b>${q.L}</b><small>${q.v.split(' ')[0].toLowerCase()}</small></div>`).join('');
+  const q=Q[low];
+  $('rFocusLabel').textContent='YOUR ONE MOMENT · '+q.L+' FOR '+q.v;
+  $('rFocusTitle').textContent=q.f; $('rFocusTip').textContent=q.tip;
+  $('rKural').textContent=q.kt; $('rKuralEn').textContent='Kural '+q.k+': '+q.ke;
+  window._res={tot,band:band[0],letter:q.L,v:q.v,scores:s};
+  updateWa(); show('result');
+  window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'trace_check_complete',trace_score:tot,trace_band:band[0],trace_focus:q.L+' '+q.v});
+}
+function msg(){const r=window._res;const nm=$('nm').value.trim(),bz=$('biz').value.trim();
+  return 'Vanakkam THADAMO! I took the Trace Check.\nScore: '+r.tot+'/21 ('+r.band+')\n'+Q.map((q,j)=>q.L+' '+r.scores[j]).join(' · ')+'\nMy one moment: '+r.letter+' for '+r.v.toLowerCase()+(nm?'\nName: '+nm:'')+(bz?'\nBusiness: '+bz:'')+'\nI would like a free trace conversation.';}
+function updateWa(){$('wa').href='https://wa.me/919962088288?text='+encodeURIComponent(msg());}
+$('nm').addEventListener('input',updateWa); $('biz').addEventListener('input',updateWa);
+$('start').addEventListener('click',()=>{i=0;render();show('quiz');});
+$('next').addEventListener('click',()=>{if(ans[i]===null)return;if(i<Q.length-1){i++;render();window.scrollTo(0,0);}else result();});
+$('back').addEventListener('click',()=>{if(i>0){i--;render();}});
+$('again').addEventListener('click',()=>{ans.fill(null);i=0;$('copied').textContent='';show('intro');});
+$('copy').addEventListener('click',()=>{const t=msg();
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(()=>{$('copied').textContent='Copied. Paste it anywhere.';},()=>{$('copied').textContent='Copy was blocked here. Use the WhatsApp button instead.';});}
+  else{$('copied').textContent='Copy is not available here. Use the WhatsApp button instead.';}});
+})();
+</script>
+</body>
+</html>
