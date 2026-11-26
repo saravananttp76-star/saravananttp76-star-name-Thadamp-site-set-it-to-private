@@ -1,20 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="nojs">
 <head>
 <meta charset="utf-8">
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5WCWVGGC');</script>
 <!-- End Google Tag Manager -->
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>THADAMO · Ideas that leave a lasting trace</title>
 <meta name="description" content="THADAMO is a creative and collaboration ecosystem from Chennai, connecting ideas, people and possibilities to create real-world impact.">
-<link rel="canonical" href="https://thadamo.com/">
+<link rel="canonical" href="/">
 <meta property="og:site_name" content="THADAMO">
 <meta property="og:type" content="website">
 <meta property="og:title" content="THADAMO · Ideas that leave a lasting trace">
 <meta property="og:description" content="THADAMO is a creative and collaboration ecosystem from Chennai, connecting ideas, people and possibilities to create real-world impact.">
-<meta property="og:url" content="https://thadamo.com/">
-<meta property="og:image" content="https://thadamo.com/assets/og.png">
+<meta property="og:url" content="/">
+<meta property="og:image" content="/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#17181C">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
@@ -22,114 +22,310 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400..700;1,400..700&family=DM+Sans:wght@400;500;600&family=Noto+Sans+Tamil:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css">
+<style>
+:root{--ink:#17181C;--paper:#F6F3EE;--v:#E2452B;--rail:60px;
+ --sumi:#17181C;--ai:#22304A;--akebono:#EBCDB7;--kinari:#ECE4D6;--washi:#F6F3EE}
+.band{position:relative;background:var(--bg);color:var(--fg)}
+.band::before{content:"";position:absolute;left:0;right:0;top:0;height:200px;background:linear-gradient(var(--prev),rgba(0,0,0,0) );pointer-events:none}
+.band.top::before{display:none}
+.dark{--fg:#F6F3EE;--body:#C9C6BF;--mute:#8E8B85;--line:#3A3B42;--eyec:#EE5A3E}
+.light{--fg:#17181C;--body:#4A4A50;--mute:#77736D;--line:#D8D2C8;--eyec:#C8361E}
+.b-sumi{--bg:var(--sumi)}.b-ai{--bg:var(--ai);--line:#3A4763}.b-akebono{--bg:var(--akebono);--line:#D9B49B}.b-kinari{--bg:var(--kinari)}.b-washi{--bg:var(--washi)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--washi);-webkit-text-size-adjust:100%}
+body{background:var(--washi);color:var(--ink);font:400 17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.serif{font-family:Fraunces,Georgia,serif}
+.it{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:400}
+.ta{font-family:"Noto Sans Tamil",sans-serif}
+.eye{font:600 12px/1.4 "DM Sans",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--eyec)}
+
+/* trace layer */
+#trace{position:absolute;left:0;top:0;pointer-events:none;z-index:1;overflow:visible}
+#trace path{fill:none;stroke:url(#lg);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+main{position:relative}
+.sec,.hero,.finale{position:relative;z-index:2}
+
+/* top bar */
+.bar{position:fixed;inset:0 0 auto 0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:calc(14px + env(safe-area-inset-top)) 22px 14px;transition:background .3s}
+.bar{color:#F6F3EE}.bar.lt{color:#17181C}.bar.solid{background:rgba(23,24,28,.82);}.bar.solid.lt{background:rgba(246,243,238,.86)}.bar.solid{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.wm{font:600 15px/1 "DM Sans",sans-serif;letter-spacing:.22em}
+.wm i{font-style:normal;color:var(--v);letter-spacing:0}
+.bar nav{display:flex;gap:18px;font:500 14px/1 "DM Sans",sans-serif}
+.bar nav a{padding:10px 0}
+.bar nav .wa{color:#EE5A3E}.bar.lt nav .wa{color:#C8361E}
+.snd{display:inline-flex;align-items:center;gap:7px;background:none;border:0;color:inherit;font:500 14px "DM Sans",sans-serif;padding:10px 0;cursor:pointer}
+.snd i{display:flex;gap:2px;align-items:flex-end;height:12px}.snd i b{width:2px;background:currentColor;height:4px;border-radius:1px}
+.snd[aria-pressed=true] i b{animation:eq 1.1s ease-in-out infinite}.snd[aria-pressed=true] i b:nth-child(2){animation-delay:.2s}.snd[aria-pressed=true] i b:nth-child(3){animation-delay:.4s}
+@keyframes eq{0%,100%{height:3px}50%{height:12px}}
+
+/* hero */
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 24px 60px}
+.hero svg{width:158px;height:58px;overflow:visible}
+.hero circle{fill:#EE5A3E;transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.2,.9,.3,1.4) both}
+.hero circle:nth-child(2){animation-delay:.35s}.hero circle:nth-child(3){animation-delay:.7s}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+.hero .line1{margin-top:44px;font-size:clamp(28px,7.6vw,44px);line-height:1.15;animation:up 1s .9s both}
+.hero .hint{margin-top:22px;color:var(--mute);font-size:13px;letter-spacing:.2em;text-transform:uppercase;animation:up 1s 1.4s both}
+.hero .hint b{display:block;margin:14px auto 0;width:1px;height:34px;background:linear-gradient(var(--mute),transparent);animation:drip 1.8s 2s infinite}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* sections */
+.sec{max-width:820px;margin:0 auto;padding:120px 24px 120px var(--rail)}
+.big{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(42px,11.4vw,92px);line-height:1.02;letter-spacing:-.022em}
+.big em{font-style:italic;font-weight:400}
+.big .dot{color:#E2452B}.dark .big .dot{color:#EE5A3E}
+.lede{margin-top:26px;color:var(--body);font-size:18px;max-width:34ch}
+.sec .eye{display:block;margin-bottom:22px}
+
+.name .tdm{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(96px,30vw,210px);line-height:.86;letter-spacing:-.03em}
+.name .tdm span{display:block;transition:color .25s}
+.name .tdm span.lit{color:#EE5A3E}
+.name .tdm span:last-child::after{content:".";color:var(--v)}
+.name .mean{margin-top:30px;font-size:20px;color:var(--body)}
+.name .mean .ta{color:var(--fg);font-weight:700}
+.hear{margin-top:28px;display:inline-flex;align-items:center;gap:12px;border:1px solid var(--line);color:var(--fg);background:none;font:500 15px "DM Sans",sans-serif;padding:13px 18px;cursor:pointer}
+.hear i{display:flex;gap:5px;align-items:center}.hear i b{display:block;border-radius:50%;background:var(--v)}
+.hear i b:nth-child(1){width:12px;height:12px}.hear i b:nth-child(2){width:9px;height:9px}.hear i b:nth-child(3){width:6px;height:6px}
+
+.method .row{margin-top:56px}
+.method .row:first-of-type{margin-top:0}
+.method p{margin-top:10px;color:var(--body);font-size:18px}
+
+.founder blockquote{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:clamp(28px,7.4vw,48px);line-height:1.2}
+.founder blockquote u{text-decoration:none;background:linear-gradient(#E2452B,#E2452B) 0 92%/0 2px no-repeat;transition:background-size 1.4s .4s}
+.founder .in blockquote u,.founder blockquote.in u{background-size:100% 2px}
+.stats{margin-top:40px;display:flex;flex-wrap:wrap;gap:26px 34px}
+.stats div{font-family:Fraunces,serif;font-size:44px;line-height:1}
+.stats small{display:block;margin-top:8px;font:400 14px/1.4 "DM Sans",sans-serif;color:var(--body)}
+.who{margin-top:36px;color:var(--body);font-size:16px}
+.who a{color:var(--fg);border-bottom:1px solid var(--v)}
+
+.list{margin-top:40px;border-top:1px solid var(--line)}
+.list a{display:block;padding:24px 34px 24px 0;border-bottom:1px solid var(--line);position:relative}
+.list a::after{content:"→";position:absolute;right:4px;top:26px;color:var(--eyec);font-size:20px;transition:transform .25s}
+.list a:active::after,.list a:hover::after{transform:translateX(6px)}
+.list .k{font:600 11px/1.4 "DM Sans",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.list .k b{color:var(--eyec);font-weight:600}
+.list h3{margin-top:6px;font-family:Fraunces,Georgia,serif;font-weight:500;font-size:30px;line-height:1.1}
+.list p{margin-top:6px;color:var(--body);font-size:16px}
+
+/* finale */
+.finale{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:90px 24px 40px}
+.finale svg{width:158px;height:58px;overflow:visible}
+.finale circle{fill:none;stroke:#CFC7BA;stroke-width:2;transform-box:fill-box;transform-origin:center;transition:fill .5s,stroke .5s,transform .6s cubic-bezier(.2,.9,.3,1.4)}
+.finale.done circle{fill:var(--v);stroke:var(--v)}
+.finale.done circle:nth-child(1){transition-delay:0s}.finale.done circle:nth-child(2){transition-delay:.32s}.finale.done circle:nth-child(3){transition-delay:.64s}
+.finale .wmb{margin-top:34px;font:600 clamp(34px,10vw,56px)/1 "DM Sans",sans-serif;letter-spacing:.22em;padding-left:.22em}
+.finale .wmb i{font-style:normal;color:var(--v);letter-spacing:0}
+.finale .tag{margin-top:18px;font-size:clamp(22px,5.8vw,32px)}
+.finale .sign{margin-top:16px;color:#C8361E;font-weight:700;font-size:22px}
+.cta{margin-top:36px;display:flex;flex-direction:column;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--v);color:#fff;font:600 16px "DM Sans",sans-serif;padding:16px 26px}
+.cta .mail{color:var(--body);font-size:16px;padding:8px}
+.social{margin-top:18px;display:flex;gap:22px;justify-content:center;color:var(--body);font-size:14px;letter-spacing:.06em}
+.foot{margin-top:56px;color:var(--mute);font-size:12px;line-height:1.7}
+
+/* reveal */
+html.js .rv{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s ease}
+html.js .rv.in{opacity:1;transform:none}
+
+@media (min-width:900px){
+  :root{--rail:96px}
+  .bar{padding:22px 40px}
+  .sec{padding-top:170px;padding-bottom:170px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html.js .rv{opacity:1;transform:none}
+}
+</style>
 </head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5WCWVGGC" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<header><a class="skip" href="#main">Skip to content</a><div class="wrap nav"><a class="wm" href="/" aria-label="THADAMO home">THADAMO<i>.</i></a><nav aria-label="Main"><a href="/" aria-current="page">Home</a><a href="/studio/">Studio</a><a href="/platform/">Platform</a><a href="/pioneers/">Pioneers</a><a href="/lab/">Lab</a><a href="/stories/">Stories</a><a href="/trace-log/">Trace Log</a><a href="/about/">About</a></nav><a class="btn" href="/contact/">Let’s connect <span class="ar" aria-hidden="true">→</span></a><button class="menu" type="button" aria-expanded="false" aria-controls="mnav">Menu</button></div><nav class="wrap mnav" id="mnav" aria-label="Mobile"><a href="/" aria-current="page">Home</a><a href="/studio/">Studio</a><a href="/platform/">Platform</a><a href="/pioneers/">Pioneers</a><a href="/lab/">Lab</a><a href="/stories/">Stories</a><a href="/trace-log/">Trace Log</a><a href="/about/">About</a><a href="/contact/">Let’s connect</a><a href="/check/">Trace Check</a></nav></header>
-<main id="main">
-<section class="hero" aria-labelledby="h1"><div class="wrap">
-<p class="eyebrow">Chennai · Rooted in Tamil identity · Open to the world</p>
-<h1 id="h1">THADAMO<span class="dot">.</span></h1>
-<p class="tag">Ideas that leave a lasting trace.</p>
-<p class="lead">A creative and collaboration ecosystem connecting ideas, people and possibilities to create real-world impact.</p>
-<div class="ctas"><a class="btn" href="#explore">Explore THADAMO <span class="ar" aria-hidden="true">→</span></a><a class="btn ghost" href="#connect">Let’s connect</a></div>
-<div class="trace" role="img" aria-label="The THADAMO three-dot trace: three footsteps, THA, DA, MO"><i></i><i></i><i></i></div>
-</div></section>
+<header class="bar" id="bar">
+  <a class="wm" href="#top" aria-label="THADAMO home">THADAMO<i>.</i></a>
+  <nav><button class="snd" id="snd" type="button" aria-pressed="false" aria-label="Sound"><i><b></b><b></b><b></b></i>Sound</button><a href="#index">Index</a><a class="wa" href="https://wa.me/919962088288?text=Hi%20THADAMO">WhatsApp</a></nav>
+</header>
 
-<section class="indigo" aria-labelledby="fd"><div class="wrap split">
-<div class="reveal"><p class="eyebrow">Who is behind it</p><h2 id="fd" style="margin-top:18px">Saravanan, founder.</h2>
-<div class="facts"><div><b>25</b><span>years in brand experience</span></div><div><b>15</b><span>years with Hello FM</span></div><div><b>2,000+</b><span>people in the network</span></div></div></div>
-<div class="reveal"><p class="quote">“An event may end in a day. A launch may last a few hours. But <em>the experience people carry stays with them</em>.”</p>
-<p style="margin-top:22px">Founder Saravanan spent 25 years in brand activation, marketing, events and creative development across South India, including about 15 years with Hello FM from its Tamil Nadu launch. THADAMO turns that lesson into an ecosystem: one place where ideas, people and capabilities meet, and leave something lasting behind.</p>
-<div class="ctas"><a class="btn light" href="/about/">About THADAMO <span class="ar" aria-hidden="true">→</span></a><a class="btn line-light" href="/stories/#field">25 years of field log</a></div></div>
-</div></section>
+<main id="top">
+<audio id="amb" src="/assets/dawn-calm.mp3" loop preload="none"></audio>
+<svg id="trace" aria-hidden="true"><defs><linearGradient id="lg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1000"></linearGradient></defs><g id="knots"></g><path id="tp"/><circle id="pen" r="4.5" fill="#E2452B"/></svg>
 
-<section id="explore" aria-labelledby="what"><div class="wrap intro">
-<div class="reveal"><p class="eyebrow">What is THADAMO?</p>
-<p class="big" id="what" style="margin-top:22px">Some ideas deserve to become more than ideas.</p>
-<div class="prose" style="margin-top:26px"><p style="font-size:1.15rem">We believe meaningful things happen when different people, perspectives and capabilities come together.</p><p style="font-size:1.15rem">THADAMO exists to discover those possibilities, bring the right people together and turn ideas into real-world impact.</p></div></div>
-<div class="reveal"><p class="lockup" aria-label="THA DA MO"><span>THA</span><span>DA</span><span>MO<i></i></span></p>
-<button class="sound" id="sound" type="button" aria-label="Hear the name: THA, DA, MO"><span class="n" aria-hidden="true"><b>THA</b><b>DA</b><b>MO</b></span>Hear the name</button>
-<p style="margin-top:14px;color:var(--body);font-size:15px"><span class="ta" lang="ta" style="color:var(--ink);font-weight:700">தடம்</span> (thadam) means trace, footprint, path.</p></div>
-</div></section>
-
-<section class="paper" aria-labelledby="eco"><div class="wrap">
-<div class="head reveal"><p class="eyebrow">The ecosystem</p><h2 id="eco">Five ways ideas become real.</h2><p class="lead">Studio and Platform are open today. Pioneers is forming its first circle. Lab shows our own early products. MO:MENT comes next, and we say so plainly.</p></div>
-<div class="eco">
-<a class="ec c1 big reveal" href="/studio/"><span class="k">THADAMO Studio</span><h3>Create &amp; Deliver</h3><p>Brand strategy, creative thinking, design, marketing, communication and experience development.</p><span class="st">Available now</span></a>
-<a class="ec c2 big reveal" href="/platform/"><span class="k">THADAMO Platform</span><h3>Connect &amp; Collaborate</h3><p>Connecting people, capabilities, businesses, projects and opportunities.</p><span class="st">Open for conversations</span></a>
-<a class="ec c3 reveal" href="/pioneers/"><span class="k">THADAMO Pioneers</span><h3>People &amp; Possibilities</h3><p>The Founding 21: a first circle of people who contribute, collaborate and create outcomes.</p><span class="st">Founding circle forming</span></a>
-<a class="ec c4 reveal" href="/lab/"><span class="k">THADAMO Lab</span><h3>Experiment &amp; Build</h3><p>Our own products first: RE:CONNECT, reCOre, RE:SEPARATE 9 and GRŌV.</p><span class="st">Early products inside</span></a>
-<div class="ec c5 reveal"><span class="k">THADAMO MO:MENT</span><h3>Gather &amp; Experience</h3><p>Conversations, gatherings, showcases and experiences that bring people and ideas together.</p><span class="st">Forthcoming</span></div>
-</div></div></section>
-
-<section class="indigo" aria-labelledby="how"><div class="wrap">
-<div class="head reveal"><p class="eyebrow">How we work</p><h2 id="how">Track. Trace. Create.</h2></div>
-<div class="method reveal"><span class="line"></span>
-<div><span class="node"></span><p class="w">Track</p><p>Observe, question and discover.</p></div>
-<div><span class="node"></span><p class="w">Trace</p><p>Understand the context, connections and opportunities.</p></div>
-<div><span class="node"></span><p class="w">Create</p><p>Turn insight into action and meaningful outcomes.</p></div>
+<div class="band b-sumi dark top" style="--prev:var(--sumi)">
+<section class="hero" aria-label="Introduction">
+  <svg viewBox="0 0 66 24" aria-hidden="true"><circle id="h1" cx="12" cy="12" r="12"/><circle id="h2" cx="39" cy="12" r="9"/><circle id="h3" cx="60" cy="12" r="6"/></svg>
+  <p class="line1 it">Every trace begins<br>with a dot.</p>
+  <p class="hint">Scroll to draw<b></b></p>
+</section>
 </div>
-<div class="studio-m reveal"><p style="font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--verm-bright)">For Studio clients</p><p><b>READ</b> &nbsp;Understand the current brand and experience.</p><p><b>REWORK</b> &nbsp;Design a better possibility.</p><p><b>LIVE</b> &nbsp;Bring it into the real world.</p></div>
-</div></section>
 
-<section aria-labelledby="ta"><div class="wrap">
-<div class="head reveal"><p class="eyebrow">Studio · Available now</p><h2 id="ta">The Trace Audit</h2><p class="lead">A practical first step for businesses that want to understand the experience they create today, and improve it.</p></div>
-<div class="audit">
-<div class="card reveal"><span class="k">What we review</span><ul><li>Every customer touchpoint</li><li>Staff, space and service</li><li>Digital presence and reviews</li><li>Word of mouth</li></ul></div>
-<div class="card reveal"><span class="k">What you receive</span><ul><li>Experience assessment</li><li>Touchpoint audit</li><li>Positioning and communication direction</li><li>A priority action roadmap</li></ul></div>
-<div class="card reveal"><span class="k">How it works</span><ul><li>Read: we walk your business like a customer</li><li>Rework: we design a better possibility</li><li>Live: we help you put it to work</li></ul></div>
-<div class="card reveal"><span class="k">Who it suits</span><p>Founders and family businesses (clinics, interiors, retail, education, manufacturing) that have outgrown word of mouth.</p></div>
+<div class="band b-ai dark" style="--prev:var(--sumi)">
+<section class="sec name" data-knot>
+  <span class="eye rv">The name</span>
+  <h1 class="tdm rv" aria-label="THADAMO"><span>THA</span><span>DA</span><span>MO</span></h1>
+  <p class="mean rv"><span class="ta">தடம்</span> (thadam) means trace, footprint, path. A Chennai studio named for what lasts.</p>
+  <button class="hear rv" id="hear" type="button"><i><b></b><b></b><b></b></i>Hear the name</button>
+</section>
 </div>
-<div class="ctas reveal"><a class="btn" href="/check/">Take the free Trace Check <span class="ar" aria-hidden="true">→</span></a><a class="btn ghost" href="https://wa.me/919962088288?text=Hi%20THADAMO%2C%20I%27d%20like%20to%20talk%20about%20a%20Trace%20Audit." target="_blank" rel="noopener">Talk about a Trace Audit</a></div>
-</div></section>
 
-<section class="paper" aria-labelledby="st"><div class="wrap">
-<div class="head reveal"><p class="eyebrow">Stories</p><h2 id="st">Traces we have already left.</h2><p class="lead">Each labelled for what it is: delivered, in progress or proposal.</p></div>
-<div class="grid3">
-<article class="story reveal"><div class="art"><svg viewBox="0 0 420 200" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="420" height="200" fill="#17181C"/><circle cx="300" cy="120" r="26" fill="#EE5A3E"/><circle cx="350" cy="120" r="19.5" fill="#EE5A3E"/><circle cx="388" cy="120" r="13" fill="#EE5A3E"/></svg></div><div class="body"><span class="pill i">Delivered</span><p class="meta">Brand Sprint 01 · Healthcare</p><h3>Meet Dr. B</h3><p style="color:var(--body)">A 25-year spine and joint practice reworked as one clear personal brand, from audit to identity to a neighbourhood activation.</p></div></article>
-<article class="story reveal"><div class="art"><svg viewBox="0 0 420 200" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="420" height="200" fill="#C8361E"/><circle cx="300" cy="120" r="26" fill="#F6F3EE"/><circle cx="350" cy="120" r="19.5" fill="#F6F3EE"/><circle cx="388" cy="120" r="13" fill="#F6F3EE"/></svg></div><div class="body"><span class="pill v">In progress</span><p class="meta">Pilot 001 · Glass &amp; interiors</p><h3>Vetrivel Glass &amp; Plywoods</h3><p style="color:var(--body)">Vetrivel means win, and glass reflects. A Madurai business rebuilt from the colours up.</p></div></article>
-<article class="story reveal"><div class="art"><svg viewBox="0 0 420 200" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="420" height="200" fill="#ECE7DF"/><circle cx="300" cy="120" r="26" fill="#17181C"/><circle cx="350" cy="120" r="19.5" fill="#17181C"/><circle cx="388" cy="120" r="13" fill="#17181C"/></svg></div><div class="body"><span class="pill ">Proposal</span><p class="meta">School activation · Education</p><h3>KAATRU</h3><p style="color:var(--body)">“Go Green”, answered with students building wind turbines in school.</p></div></article>
+<div class="band b-akebono light" style="--prev:var(--ai)">
+<section class="sec" data-knot>
+  <span class="eye rv">What it is</span>
+  <h2 class="big rv">Ideas that leave a lasting <em>trace</em><span class="dot">.</span></h2>
+  <p class="lede rv">A creative and collaboration ecosystem in Chennai, connecting ideas, people and possibilities to create real-world impact. Rooted in Tamil identity. Open to the world.</p>
+</section>
 </div>
-<div class="ctas reveal"><a class="btn" href="/stories/">See all stories <span class="ar" aria-hidden="true">→</span></a></div>
-</div></section>
 
-<section aria-labelledby="lg"><div class="wrap split">
-<div class="reveal"><p class="eyebrow">Trace Log</p><h2 id="lg" style="margin-top:18px">Publishing the work is the work.</h2><p class="lead" style="margin-top:18px">A permanent, dated record of everything THADAMO does: projects, experiments, gatherings and lessons. Each entry is a footprint.</p><div class="ctas"><a class="btn ghost" href="/trace-log/">Read the Trace Log <span class="ar" aria-hidden="true">→</span></a></div></div>
-<div class="reveal"><ul class="log"><li><time>26 Nov 2026</time><span class="mk l"></span><div><h3>Website 2.0 goes live</h3></div></li><li><time>26 Nov 2026</time><span class="mk m"></span><div><h3>Trace Read 01 published: Chennai Metro</h3></div></li><li><time>26 Nov 2026</time><span class="mk m"></span><div><h3>Thadam Stories · Origins 01 published</h3></div></li><li><time>26 Nov 2026</time><span class="mk m"></span><div><h3>THADAMO Lab opens with four products</h3></div></li></ul></div>
-</div></section>
-
-<section class="paper" aria-labelledby="who"><div class="wrap">
-<div class="head reveal"><p class="eyebrow">Find where you fit</p><h2 id="who">If you have one of these, there is a place for you.</h2></div>
-<div class="fit">
-<a class="fitc reveal" href="/studio/"><span class="q">I run a business and want people to remember it for the right reasons.</span><p>Start with the free Trace Check, then a Trace Audit.</p><span class="go">Go to Studio <span class="ar" aria-hidden="true">→</span></span></a>
-<a class="fitc reveal" href="/platform/"><span class="q">I have a skill, an idea or an opportunity, and want the right people around it.</span><p>Start a collaboration conversation on the Platform.</p><span class="go">Go to Platform <span class="ar" aria-hidden="true">→</span></span></a>
-<a class="fitc reveal" href="/pioneers/"><span class="q">I want to help build something meaningful from the beginning.</span><p>Apply for the Founding 21.</p><span class="go">Go to Pioneers <span class="ar" aria-hidden="true">→</span></span></a>
-</div></div></section>
-<section class="connect" id="connect" aria-labelledby="cx"><div class="wrap grid">
-<div class="reveal"><p class="eyebrow">Let’s connect</p><h2 id="cx" style="margin-top:18px">Ideas should not remain ideas<span class="dot">.</span></h2>
-<p class="lead" style="margin-top:18px">Every message reaches the founder directly. Pick whatever is easiest for you.</p>
-<div class="direct">
-<a href="mailto:hello@thadamo.com"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13"/><path d="M3.5 6l8.5 7 8.5-7"/></svg>hello@thadamo.com</a>
-<a href="https://wa.me/919962088288?text=Hi%20THADAMO" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.6c.2 2.6 2.3 5 5.2 5.9l1.2-1.2 2 .9-.4 1.6c-3.8.4-8.4-3.6-8.6-7.6L10 7.6l1 1.9z"/></svg>+91 99620 88288</a>
+<div class="band b-kinari light" style="--prev:var(--akebono)">
+<section class="sec method">
+  <span class="eye rv">How we work</span>
+  <div class="row" data-knot><h2 class="big rv">Read<span class="dot">.</span></h2><p class="rv">We walk your business the way a customer does.</p></div>
+  <div class="row" data-knot><h2 class="big rv">Rework<span class="dot">.</span></h2><p class="rv">We design a better possibility.</p></div>
+  <div class="row" data-knot><h2 class="big rv">Live<span class="dot">.</span></h2><p class="rv">We help you put it into the real world.</p></div>
+</section>
 </div>
-<div style="margin-top:24px"><div class="social"><a href="https://wa.me/919962088288?text=Hi%20THADAMO" target="_blank" rel="noopener" aria-label="WhatsApp +91 99620 88288"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.6c.2 2.6 2.3 5 5.2 5.9l1.2-1.2 2 .9-.4 1.6c-3.8.4-8.4-3.6-8.6-7.6L10 7.6l1 1.9z"/></svg></a><a href="https://www.instagram.com/thadamo.studio/" target="_blank" rel="noopener" aria-label="THADAMO on Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/thadamo.studio/" target="_blank" rel="noopener" aria-label="THADAMO on Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14.5 21v-8h3l.5-3.5h-3.5V7.6c0-1 .4-1.8 1.9-1.8H18V2.7c-.5-.1-1.6-.2-2.8-.2-2.7 0-4.3 1.6-4.3 4.5v2.5H8V13h2.9v8"/></svg></a><a href="mailto:hello@thadamo.com" aria-label="Email hello@thadamo.com"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13"/><path d="M3.5 6l8.5 7 8.5-7"/></svg></a></div></div></div>
-<div class="reveal"><form class="f" novalidate data-title="Message from thadamo.com" data-done="cdone">
-<label>Your name<input name="name" data-label="Name" required autocomplete="name"></label>
-<label>Phone or email<input name="reach" data-label="Reach me at" required autocomplete="email"></label>
-<label>What would you like to make happen?<textarea name="msg" data-label="Message" required></textarea></label>
-<p class="err" aria-live="polite"></p>
-<div><button class="btn" type="submit">Send on WhatsApp <span class="ar" aria-hidden="true">→</span></button><p class="note">Nothing is stored on this website. Your message opens in WhatsApp, ready to send.</p></div>
-</form>
-<div class="done" id="cdone" role="status" aria-live="polite"><h3>Almost there. Tap send.</h3><p>Your message is ready in WhatsApp. Press send and we will reply personally.</p><div class="ctas"><a class="btn light send" href="#" target="_blank" rel="noopener">Open WhatsApp and send <span class="ar" aria-hidden="true">→</span></a></div></div></div>
-</div></section>
+
+<div class="band b-washi light" style="--prev:var(--kinari)">
+<section class="sec founder" data-knot>
+  <span class="eye rv">Who is behind it</span>
+  <blockquote class="rv">“An event may end in a day. A launch may last a few hours. But <u>the experience people carry stays with them</u>.”</blockquote>
+  <div class="stats rv">
+    <div>25<small>years in brand<br>experience</small></div>
+    <div>15<small>years with<br>Hello FM</small></div>
+    <div>2,000+<small>people in<br>the network</small></div>
+  </div>
+  <p class="who rv">Saravanan, founder. 25 years of brand activation, events and creative work across South India. <a href="/about/">The story</a></p>
+</section>
+</div>
+
+<div class="band b-washi light" style="--prev:var(--washi)">
+<section class="sec" data-knot>
+  <span class="eye rv">Traces already left</span>
+  <h2 class="big rv">The work<span class="dot">.</span></h2>
+  <div class="list rv">
+    <a href="/stories/"><span class="k"><b>Delivered</b> · Healthcare</span><h3>Meet Dr. B</h3><p>A 25-year spine and joint practice, reworked as one clear personal brand.</p></a>
+    <a href="/stories/"><span class="k"><b>In progress</b> · Glass &amp; interiors</span><h3>Vetrivel Glass &amp; Plywoods</h3><p>Vetrivel means win, and glass reflects. A Madurai business rebuilt from the colours up.</p></a>
+    <a href="/stories/chennai-metro/"><span class="k"><b>Trace Read 01</b> · Public</span><h3>Chennai Metro</h3><p>A city's brand, read letter by letter.</p></a>
+  </div>
+</section>
+</div>
+
+<div class="band b-kinari light" style="--prev:var(--washi)">
+<section class="sec" id="index" data-knot>
+  <span class="eye rv">Go deeper</span>
+  <h2 class="big rv">Find your place<span class="dot">.</span></h2>
+  <div class="list rv">
+    <a href="/studio/"><span class="k"><b>Available now</b></span><h3>Studio</h3><p>Brand strategy, creative and experience. Starts with a Trace Audit.</p></a>
+    <a href="/check/"><span class="k"><b>Free · 2 minutes</b></span><h3>Trace Check</h3><p>Seven questions on how your business is remembered.</p></a>
+    <a href="/platform/"><span class="k">Open for conversations</span><h3>Platform</h3><p>People, capabilities and opportunities, connected.</p></a>
+    <a href="/pioneers/"><span class="k">Founding circle forming</span><h3>Pioneers</h3><p>The Founding 21.</p></a>
+    <a href="/lab/"><span class="k">Early products</span><h3>Lab</h3><p>RE:CONNECT, reCOre, RE:SEPARATE 9 and GRŌV.</p></a>
+    <a href="/trace-log/"><span class="k">Dated, public</span><h3>Trace Log</h3><p>Every footprint, on the record.</p></a>
+  </div>
+</section>
+</div>
+
+<div class="band b-washi light" style="--prev:var(--kinari)">
+<section class="finale" id="finale" aria-label="Contact">
+  <svg viewBox="0 0 66 24" aria-hidden="true"><circle id="f1" cx="12" cy="12" r="12"/><circle cx="39" cy="12" r="9"/><circle cx="60" cy="12" r="6"/></svg>
+  <div class="after rv">
+    <p class="wmb">THADAMO<i>.</i></p>
+    <p class="tag it">Leave a trace. Create what’s next.</p>
+    <p class="sign ta">தடம் பதிப்போம்.</p>
+    <div class="cta">
+      <a class="btn" href="https://wa.me/919962088288?text=Hi%20THADAMO">Start on WhatsApp →</a>
+      <a class="mail" href="mailto:hello@thadamo.com">hello@thadamo.com</a>
+    </div>
+    <div class="social"><a href="https://www.instagram.com/thadamo.studio/">Instagram</a><a href="https://www.facebook.com/thadamo.studio/">Facebook</a><a href="tel:+919962088288">+91 99620 88288</a></div>
+    <p class="foot">© 2026 THADAMO · Chennai, Tamil Nadu<br>We use what you share only to reply to you.</p>
+  </div>
+</section>
+</div>
+
+
 </main>
-<footer><div class="wrap"><a class="wm" href="/" aria-label="THADAMO home">THADAMO<i>.</i></a>
-<div class="foot"><div><p class="tagline">Leave a trace. Create what’s next.</p><p style="margin-top:8px">A creative and collaboration ecosystem. Chennai, Tamil Nadu. Open to the world.</p><p class="ta" lang="ta">தடம் பதிப்போம்</p><div class="social"><a href="https://wa.me/919962088288?text=Hi%20THADAMO" target="_blank" rel="noopener" aria-label="WhatsApp +91 99620 88288"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.6c.2 2.6 2.3 5 5.2 5.9l1.2-1.2 2 .9-.4 1.6c-3.8.4-8.4-3.6-8.6-7.6L10 7.6l1 1.9z"/></svg></a><a href="https://www.instagram.com/thadamo.studio/" target="_blank" rel="noopener" aria-label="THADAMO on Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/thadamo.studio/" target="_blank" rel="noopener" aria-label="THADAMO on Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14.5 21v-8h3l.5-3.5h-3.5V7.6c0-1 .4-1.8 1.9-1.8H18V2.7c-.5-.1-1.6-.2-2.8-.2-2.7 0-4.3 1.6-4.3 4.5v2.5H8V13h2.9v8"/></svg></a><a href="mailto:hello@thadamo.com" aria-label="Email hello@thadamo.com"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13"/><path d="M3.5 6l8.5 7 8.5-7"/></svg></a></div></div>
-<div><a href="/studio/">Studio</a><a href="/studio/#audit">Trace Audit</a><a href="/check/">Trace Check</a><a href="/platform/">Platform</a><a href="/pioneers/">Pioneers</a><a href="/lab/">Lab</a></div>
-<div><a href="/stories/">Stories</a><a href="/trace-log/">Trace Log</a><a href="/about/">About</a><a href="/contact/">Let’s connect</a><a href="mailto:hello@thadamo.com">hello@thadamo.com</a><a href="https://wa.me/919962088288?text=Hi%20THADAMO" target="_blank" rel="noopener">WhatsApp +91 99620 88288</a></div></div>
-<div class="legal"><span>© <span class="yr">2026</span> THADAMO · Chennai, India</span><span>We use what you share only to reply to you. We never sell it.</span></div></div></footer>
-<script src="/assets/site.js"></script>
+
+<script>
+(function(){
+var d=document,root=d.documentElement;root.className='js';
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+var svg=d.getElementById('trace'),tp=d.getElementById('tp'),pen=d.getElementById('pen'),knotsG=d.getElementById('knots'),fin=d.getElementById('finale');
+var L=0,samples=[],soundOn=false,done=false;
+
+function pos(el){var r=el.getBoundingClientRect();return {x:r.left+r.width/2+scrollX,y:r.top+r.height/2+scrollY,top:r.top+scrollY,bottom:r.bottom+scrollY,left:r.left+scrollX}}
+function cr(p){var s='M'+p[0][0].toFixed(1)+','+p[0][1].toFixed(1);for(var i=0;i<p.length-1;i++){var p0=p[i-1]||p[i],p1=p[i],p2=p[i+1],p3=p[i+2]||p2;
+ s+='C'+(p1[0]+(p2[0]-p0[0])/6).toFixed(1)+','+(p1[1]+(p2[1]-p0[1])/6).toFixed(1)+' '+(p2[0]-(p3[0]-p1[0])/6).toFixed(1)+','+(p2[1]-(p3[1]-p1[1])/6).toFixed(1)+' '+p2[0].toFixed(1)+','+p2[1].toFixed(1);}return s}
+
+function build(){
+ var W=root.clientWidth,H=Math.max(d.body.scrollHeight,root.scrollHeight);
+ svg.setAttribute('width',W);svg.setAttribute('height',H);svg.setAttribute('viewBox','0 0 '+W+' '+H);
+ var first=d.querySelector('.sec'),R=first.getBoundingClientRect().left+parseFloat(getComputedStyle(first).paddingLeft)/2;
+ var EDGE=Math.min(W-26,first.getBoundingClientRect().right-20);
+ var h3=pos(d.getElementById('h3')),hero=pos(d.querySelector('.hero'));
+ var P=[[h3.x,h3.y],[h3.x+36,h3.y+18],[EDGE,h3.y+120],[EDGE,hero.bottom-70],[R,hero.bottom+50]];
+ knotsG.innerHTML='';
+ var r=15,secs=d.querySelectorAll('.sec');
+ secs.forEach(function(s,si){
+  var sp=pos(s),ks=s.hasAttribute('data-knot')?[s.querySelector('.big,.tdm,blockquote')]:[].slice.call(s.querySelectorAll('[data-knot] .big'));
+  ks.forEach(function(k){
+   var kr=k.getBoundingClientRect(),kx=R,ky=kr.top+scrollY+Math.min(kr.height/2,parseFloat(getComputedStyle(k).fontSize)*0.55);
+   P.push([kx,ky-r*3.2],[kx+r,ky-r*.15],[kx,ky+r],[kx-r,ky],[kx,ky-r],[kx+r*.9,ky+r*.75],[kx,ky+r*3.4]);
+   var c=d.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('cx',kx);c.setAttribute('cy',ky);c.setAttribute('r',5);c.setAttribute('fill','#E2452B');knotsG.appendChild(c);
+  });
+  P.push([R,sp.bottom-90]);
+  if(si<secs.length-1){P.push([EDGE,sp.bottom-18],[R,sp.bottom+70]);}
+ });
+ var f1=pos(d.getElementById('f1')),fp=pos(fin);
+ P.push([EDGE*.55,fp.top+40],[f1.x-60,f1.y-70],[f1.x-14,f1.y-12],[f1.x,f1.y]);
+ tp.setAttribute('d',cr(P));
+ var lg=d.getElementById('lg');lg.setAttribute('y2',H);lg.innerHTML='';
+ d.querySelectorAll('.band').forEach(function(b){var top=b.getBoundingClientRect().top+scrollY,c=b.classList.contains('dark')?'#F6F3EE':'#17181C';
+  [[top+60,c],[b.getBoundingClientRect().bottom+scrollY-60,c]].forEach(function(st){var e=d.createElementNS('http://www.w3.org/2000/svg','stop');e.setAttribute('offset',Math.max(0,Math.min(1,st[0]/H)));e.setAttribute('stop-color',st[1]);lg.appendChild(e)})});
+ L=tp.getTotalLength();tp.style.strokeDasharray=L+' '+L;
+ samples=[];var m=0,N=900;for(var i=0;i<=N;i++){var l=L*i/N,pt=tp.getPointAtLength(l);m=Math.max(m,pt.y);samples.push([l,m]);}
+ update(true);
+}
+function lenAt(y){var lo=0,hi=samples.length-1;if(y<=samples[0][1])return 0;if(y>=samples[hi][1])return L;
+ while(hi-lo>1){var mid=(lo+hi)>>1;if(samples[mid][1]<y)lo=mid;else hi=mid;}
+ var a=samples[lo],b=samples[hi],t=(y-a[1])/((b[1]-a[1])||1);return a[0]+(b[0]-a[0])*t}
+var shown=0,target=0,raf=0;
+function update(snap){
+ var y=scrollY+innerHeight*0.62;target=reduce?L:lenAt(y);
+ if(snap)shown=target;
+ if(!raf)raf=requestAnimationFrame(tick);
+ var bar=d.getElementById('bar');bar.classList.toggle('solid',scrollY>innerHeight*.6);
+ var under=d.elementsFromPoint(20,40).find?d.elementsFromPoint(20,40).find(function(e){return e.classList&&e.classList.contains('band')}):null;
+ if(under)bar.classList.toggle('lt',under.classList.contains('light'));
+}
+function tick(){raf=0;shown+=(target-shown)*0.22;if(Math.abs(target-shown)<.5)shown=target;
+ tp.style.strokeDashoffset=(L-shown).toFixed(1);var pt=tp.getPointAtLength(shown);pen.setAttribute('cx',pt.x);pen.setAttribute('cy',pt.y);
+ pen.style.opacity=shown>=L-1?0:1;
+ if(!done&&shown>=L-2){done=true;fin.classList.add('done');if(soundOn)chime();}
+ if(shown!==target)raf=requestAnimationFrame(tick);}
+
+/* sound: the THA·DA·MO notes, G4 C5 E5 */
+var ctx;function chime(lightEl){try{ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();ctx.resume();}catch(e){return}
+ [392,523.25,659.25].forEach(function(f,i){var t=ctx.currentTime+i*.32,o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=f;
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.12,t+.015);g.gain.exponentialRampToValueAtTime(.0001,t+1.6);o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+1.7);
+  if(lightEl){setTimeout(function(){lightEl[i].classList.add('lit');setTimeout(function(){lightEl[i].classList.remove('lit')},420)},i*320)}});}
+var amb=d.getElementById('amb'),snd=d.getElementById('snd'),fadeT;
+function fadeTo(v,ms){clearInterval(fadeT);var s0=amb.volume,t0=Date.now();fadeT=setInterval(function(){var k=Math.min(1,(Date.now()-t0)/ms);amb.volume=s0+(v-s0)*k;if(k>=1){clearInterval(fadeT);if(v===0)amb.pause()}},40)}
+function setSound(on){soundOn=on;snd.setAttribute('aria-pressed',on);if(on){amb.volume=0;var p=amb.play();if(p&&p.catch)p.catch(function(){});fadeTo(.28,3500)}else fadeTo(0,800)}
+snd.addEventListener('click',function(){setSound(!soundOn);if(soundOn&&ctx===undefined)chime();});
+d.getElementById('hear').addEventListener('click',function(){if(!soundOn)setSound(true);chime(d.querySelectorAll('.tdm span'))});
+d.addEventListener('visibilitychange',function(){if(d.hidden&&soundOn)amb.pause();else if(!d.hidden&&soundOn)amb.play()});
+
+/* reveal */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -12% 0px'});
+d.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+
+addEventListener('scroll',function(){update()},{passive:true});
+var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(build,150)});
+if(d.fonts&&d.fonts.ready)d.fonts.ready.then(build);
+addEventListener('load',build);build();
+})();
+</script>
 </body>
 </html>
