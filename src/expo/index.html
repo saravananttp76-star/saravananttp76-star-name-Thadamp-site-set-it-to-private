@@ -85,7 +85,7 @@ footer a{color:var(--muted)}
     <h1>Which stalls will you <em>remember</em>?</h1>
     <p class="lead">A 2-minute trace game. Tell us what stayed with you today. On Sunday, see the 10 stalls the expo remembered.</p>
     <p class="ta">இன்று எந்த ஸ்டால்கள் உங்கள் நினைவில் நின்றன?</p>
-    <p class="draw"><b>Lucky draw:</b> 3 players win a free 30-minute brand session with THADAMO. Winners announced Sunday.</p>
+    <p class="draw"><b>For business owners:</b> the first 10 who send their answers get a free 30-minute brand session with THADAMO (3 fixes to get your business remembered). Everyone who sends gets the Remembered 10 on Sunday.</p>
     <div class="btns">
       <button class="btn" data-path="visitor">I'm visiting the expo</button>
       <button class="btn ghost" data-path="exhibitor">I have a stall here</button>
@@ -157,7 +157,7 @@ footer a{color:var(--muted)}
       <a class="btn wa" id="vrWa" href="#" target="_blank" rel="noopener">Send to THADAMO on WhatsApp</a>
       <a class="btn ghost" href="/check/?utm_source=expo&amp;utm_medium=game">Take the Trace Check for your business</a>
     </div>
-    <p class="small" style="margin-top:14px">Send it to enter the lucky draw (3 free 30-minute brand sessions) and get the Remembered 10 on Sunday. Your answers reach THADAMO only if you send them, and we only ever share totals, never names.</p>
+    <p class="small" style="margin-top:14px">Send it to get the Remembered 10 on Sunday. If you run a business, the first 10 to send get a free 30-minute brand session. Your answers reach THADAMO only if you send them, and we only ever share totals, never names.</p>
   </section>
 
   <!-- EXHIBITOR -->
@@ -200,7 +200,7 @@ footer a{color:var(--muted)}
   </section>
 
   <footer>
-    <span>THADAMO · A brand studio in Chennai. We help businesses get remembered.</span>
+    <span>THADAMO · A brand studio in Chennai. We help businesses get remembered. An independent study by THADAMO, not organised or endorsed by BNI.</span>
     <a href="https://wa.me/919962088288">WhatsApp 99620 88288</a>
   </footer>
 </main>
@@ -272,7 +272,7 @@ footer a{color:var(--muted)}
       '\nI remember: '+list.map(function(s,i){return (i+1)+') '+s}).join('  ')+
       '\nWhy #1 stayed: '+(whyText[st.why]||'')+
       '\nI walk past when: '+(st.past||'')+
-      '\nPlease enter me in the lucky draw and send me the Remembered 10 on Sunday.';
+      '\nPlease send me the Remembered 10 on Sunday'+(biz?', and a free brand session if I am among the first 10.':'.');
     $('vrWa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
     go('vr');
   };
