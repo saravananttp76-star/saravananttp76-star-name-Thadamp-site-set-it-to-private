@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5WCWVGGC');</script>
+<!-- End Google Tag Manager -->
+<meta name="theme-color" content="#17181C">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expo Trace — Which stalls will you remember? · THADAMO</title>
+<meta name="description" content="A 2-minute game at the BNI Mega Business Owners Expo, Chennai. Tell us which stalls stayed with you. On Sunday, see the 10 stalls Chennai remembered.">
+<meta property="og:title" content="Expo Trace — Which stalls will you remember?">
+<meta property="og:description" content="A 2-minute game by THADAMO at the BNI Mega Business Owners Expo, Chennai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400..700;1,400..700&family=DM+Sans:wght@400;500;600&family=Noto+Sans+Tamil:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17181C;--paper:#F6F3EE;--raised:#ECE7DF;--verm:#E2452B;--verm-text:#C8361E;--muted:#4A4A50;--rule:#D8D2C8}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font-family:'DM Sans',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:560px;margin:0 auto;padding:24px 20px 56px;min-height:100vh;display:flex;flex-direction:column}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px}
+.wm{font-weight:600;font-size:18px;letter-spacing:.22em;color:var(--ink);text-decoration:none}.wm i{font-style:normal;color:var(--verm);letter-spacing:0}
+.trail{display:flex;gap:10px;align-items:center}
+.trail b{width:10px;height:10px;border-radius:50%;background:var(--rule);transition:background .3s,transform .3s}
+.trail b.on{background:var(--verm);transform:scale(1.25)}
+.trail b.done{background:var(--ink)}
+.kick{font-weight:600;font-size:12.5px;letter-spacing:.18em;color:var(--verm-text);margin:0;text-transform:uppercase}
+h1{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:42px;line-height:1.06;letter-spacing:-.02em;margin:14px 0 14px}
+h1 em,h2 em{font-style:italic}
+h2{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:31px;line-height:1.15;margin:6px 0 6px}
+p{line-height:1.55;margin:0 0 14px}
+.lead{font-size:17.5px;color:var(--muted)}
+.ta{font-family:'Noto Sans Tamil',sans-serif;font-size:15px;color:var(--muted);margin:4px 0 0}
+.btns{display:flex;flex-direction:column;gap:12px;margin-top:26px}
+.btn{appearance:none;border:1.5px solid var(--ink);background:var(--ink);color:var(--paper);font:600 17px 'DM Sans',Arial,sans-serif;border-radius:4px;padding:16px 22px;min-height:54px;cursor:pointer;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:10px;width:100%}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.wa{background:#1F8A4C;border-color:#1F8A4C}
+.btn:disabled{opacity:.35;cursor:not-allowed}
+.btn:focus-visible,.opt:focus-within,input:focus-visible{outline:3px solid var(--verm);outline-offset:2px}
+.screen{display:none;animation:in .35s ease}
+.screen.show{display:block}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.opts{display:flex;flex-direction:column;gap:10px;margin-top:20px}
+.opt{display:flex;align-items:center;gap:14px;border:1.5px solid var(--rule);border-radius:4px;padding:14px 16px;min-height:56px;cursor:pointer;background:#FBF9F5;font-size:16px}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt .dot{flex:none;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--muted)}
+.opt.sel{border-color:var(--ink);background:#fff}
+.opt.sel .dot{background:var(--verm);border-color:var(--verm)}
+label.f{display:block;font-weight:600;font-size:14px;margin:18px 0 6px}
+input[type=text]{width:100%;font:16px 'DM Sans',Arial,sans-serif;padding:14px 14px;border:1.5px solid var(--rule);border-radius:4px;background:#fff;color:var(--ink)}
+.num{display:flex;gap:12px;align-items:center;margin-top:12px}
+.num span{flex:none;width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:14px}
+.num input{margin:0}
+.hint{font-size:14px;color:var(--muted);margin-top:10px}
+.card{background:var(--ink);color:var(--paper);border-radius:6px;padding:28px 24px;margin:20px 0 8px}
+.card .kick{color:#EE5A3E}
+.card h2{color:var(--paper)}
+.card ol{margin:16px 0 0;padding:0;list-style:none;counter-reset:s}
+.card li{counter-increment:s;display:flex;gap:12px;align-items:baseline;padding:10px 0;border-top:1px solid #34353B;font-size:17px}
+.card li::before{content:counter(s);font-family:'Fraunces',Georgia,serif;color:#EE5A3E;font-size:20px;width:18px}
+.insight{font-family:'Fraunces',Georgia,serif;font-size:21px;line-height:1.35;margin:22px 0 6px}
+.small{font-size:13.5px;color:var(--muted);line-height:1.5}
+.back{appearance:none;background:none;border:0;color:var(--muted);font:500 15px 'DM Sans',Arial,sans-serif;padding:8px 0;cursor:pointer;margin-top:10px}
+footer{margin-top:auto;padding-top:34px;font-size:13px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5WCWVGGC" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<main>
+  <div class="top">
+    <a class="wm" href="/" aria-label="THADAMO home">THADAMO<i>.</i></a>
+    <div class="trail" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></div>
+  </div>
+
+  <!-- 0. Intro -->
+  <section class="screen show" id="s0">
+    <p class="kick">BNI Mega Business Owners Expo</p>
+    <h1>Which stalls will you <em>remember</em>?</h1>
+    <p class="lead">A 2-minute trace game. Tell us what stayed with you today. On Sunday, see the 10 stalls the expo remembered.</p>
+    <p class="ta">இன்று எந்த ஸ்டால்கள் உங்கள் நினைவில் நின்றன?</p>
+    <div class="btns">
+      <button class="btn" data-path="visitor">I'm visiting the expo</button>
+      <button class="btn ghost" data-path="exhibitor">I have a stall here</button>
+    </div>
+  </section>
+
+  <!-- VISITOR -->
+  <section class="screen" id="v1">
+    <p class="kick">Trace 1 of 4</p>
+    <h2>Name three stalls you <em>remember</em>.</h2>
+    <p class="ta">நினைவில் நிற்கும் மூன்று ஸ்டால்கள்</p>
+    <p class="hint">Don't look around. Whatever comes to mind first. "The sweets one" is fine.</p>
+    <div class="num"><span>1</span><input type="text" id="r1" autocomplete="off" maxlength="60" aria-label="First stall you remember"></div>
+    <div class="num"><span>2</span><input type="text" id="r2" autocomplete="off" maxlength="60" aria-label="Second stall you remember"></div>
+    <div class="num"><span>3</span><input type="text" id="r3" autocomplete="off" maxlength="60" aria-label="Third stall you remember"></div>
+    <div class="btns"><button class="btn" id="v1n" disabled>Next</button></div>
+    <button class="back" data-back>← Back</button>
+  </section>
+
+  <section class="screen" id="v2">
+    <p class="kick">Trace 2 of 4</p>
+    <h2>Why did <em id="firstName">the first one</em> stay with you?</h2>
+    <div class="opts" data-group="why">
+      <label class="opt"><input type="radio" name="why" value="taste"><span class="dot"></span>They let me taste or try something</label>
+      <label class="opt"><input type="radio" name="why" value="demo"><span class="dot"></span>A live demo caught my eye</label>
+      <label class="opt"><input type="radio" name="why" value="sign"><span class="dot"></span>I understood what they do in a second</label>
+      <label class="opt"><input type="radio" name="why" value="person"><span class="dot"></span>Someone was warm and welcoming</label>
+      <label class="opt"><input type="radio" name="why" value="offer"><span class="dot"></span>An offer or a giveaway</label>
+      <label class="opt"><input type="radio" name="why" value="unsure"><span class="dot"></span>Not sure. It just stayed.</label>
+    </div>
+    <div class="btns"><button class="btn" id="v2n" disabled>Next</button></div>
+    <button class="back" data-back>← Back</button>
+  </section>
+
+  <section class="screen" id="v3">
+    <p class="kick">Trace 3 of 4</p>
+    <h2>What makes you <em>walk past</em> a stall?</h2>
+    <div class="opts" data-group="past">
+      <label class="opt"><input type="radio" name="past" value="Couldn't tell what they sell"><span class="dot"></span>I couldn't tell what they sell</label>
+      <label class="opt"><input type="radio" name="past" value="Looked like every other stall"><span class="dot"></span>It looked like every other stall</label>
+      <label class="opt"><input type="radio" name="past" value="Pushy selling"><span class="dot"></span>Someone was too pushy</label>
+      <label class="opt"><input type="radio" name="past" value="Nobody looked up"><span class="dot"></span>Nobody looked up from their phone</label>
+      <label class="opt"><input type="radio" name="past" value="Too crowded"><span class="dot"></span>It was too crowded to stop</label>
+    </div>
+    <div class="btns"><button class="btn" id="v3n" disabled>Next</button></div>
+    <button class="back" data-back>← Back</button>
+  </section>
+
+  <section class="screen" id="v4">
+    <p class="kick">Trace 4 of 4</p>
+    <h2>And <em>you</em>?</h2>
+    <label class="f" for="vname">Your name</label>
+    <input type="text" id="vname" autocomplete="given-name" maxlength="40">
+    <label class="f" for="vbiz">Your business, in a few words (optional)</label>
+    <input type="text" id="vbiz" autocomplete="organization" maxlength="60" placeholder="e.g. Interiors, Anna Nagar">
+    <div class="btns"><button class="btn" id="v4n" disabled>See my trace</button></div>
+    <button class="back" data-back>← Back</button>
+  </section>
+
+  <section class="screen" id="vr">
+    <p class="kick">Your expo trace</p>
+    <div class="card">
+      <h2 id="vrName">You remembered</h2>
+      <ol id="vrList"></ol>
+    </div>
+    <p class="insight" id="vrInsight"></p>
+    <p class="lead" id="vrBiz"></p>
+    <div class="btns">
+      <a class="btn wa" id="vrWa" href="#" target="_blank" rel="noopener">Send to THADAMO on WhatsApp</a>
+      <a class="btn ghost" href="/check/?utm_source=expo&amp;utm_medium=game">Take the Trace Check for your business</a>
+    </div>
+    <p class="small" style="margin-top:14px">Send it and we'll share the Remembered 10 with you on Sunday. Your answers reach THADAMO only if you send them, and we only ever share totals, never names.</p>
+  </section>
+
+  <!-- EXHIBITOR -->
+  <section class="screen" id="e1">
+    <p class="kick">For exhibitors · 1 of 2</p>
+    <h2>Will visitors <em>remember</em> your stall?</h2>
+    <p class="lead">We're asking visitors leaving the hall which stalls stayed with them. Tell us yours, and we'll tell you privately how you did.</p>
+    <label class="f" for="estall">Your stall or business name</label>
+    <input type="text" id="estall" autocomplete="organization" maxlength="60">
+    <label class="f" for="ename">Your name</label>
+    <input type="text" id="ename" autocomplete="given-name" maxlength="40">
+    <div class="btns"><button class="btn" id="e1n" disabled>Next</button></div>
+    <button class="back" data-back>← Back</button>
+  </section>
+
+  <section class="screen" id="e2">
+    <p class="kick">For exhibitors · 2 of 2</p>
+    <h2>Your guess: how many visitors will <em>name</em> your stall?</h2>
+    <div class="opts" data-group="guess">
+      <label class="opt"><input type="radio" name="guess" value="Most of them"><span class="dot"></span>Most of them</label>
+      <label class="opt"><input type="radio" name="guess" value="Quite a few"><span class="dot"></span>Quite a few</label>
+      <label class="opt"><input type="radio" name="guess" value="A handful"><span class="dot"></span>A handful</label>
+      <label class="opt"><input type="radio" name="guess" value="Honestly, not sure"><span class="dot"></span>Honestly, not sure</label>
+    </div>
+    <div class="btns"><button class="btn" id="e2n" disabled>See what's next</button></div>
+    <button class="back" data-back>← Back</button>
+  </section>
+
+  <section class="screen" id="er">
+    <p class="kick">Your stall's trace</p>
+    <div class="card">
+      <h2 id="erTitle">Let's find out.</h2>
+      <p style="color:#C9C6BF;margin-top:12px" id="erText"></p>
+    </div>
+    <p class="insight">Every stall here paid to be remembered. Very few will ever find out if they were.</p>
+    <div class="btns">
+      <a class="btn wa" id="erWa" href="#" target="_blank" rel="noopener">Send to THADAMO on WhatsApp</a>
+    </div>
+    <p class="small" style="margin-top:14px">We'll message your result privately after the expo. We never share one stall's result with another.</p>
+  </section>
+
+  <footer>
+    <span>THADAMO · A brand studio in Chennai. We help businesses get remembered.</span>
+    <a href="https://wa.me/919962088288">WhatsApp 99620 88288</a>
+  </footer>
+</main>
+
+<script>
+(function(){
+  var WA='919962088288';
+  var st={path:null,why:null,past:null,guess:null};
+  var hist=[];
+  var trail=document.querySelectorAll('.trail b');
+  var steps={s0:0,v1:1,v2:2,v3:3,v4:4,vr:5,e1:2,e2:3,er:5};
+  function $(id){return document.getElementById(id)}
+  function val(id){return $(id).value.trim()}
+  function go(id,push){
+    var cur=document.querySelector('.screen.show');
+    if(push!==false&&cur)hist.push(cur.id);
+    document.querySelectorAll('.screen').forEach(function(s){s.classList.remove('show')});
+    $(id).classList.add('show');
+    var n=steps[id]||0;
+    trail.forEach(function(b,i){b.classList.toggle('done',i<n);b.classList.toggle('on',i===n&&n<5)});
+    if(n>=5)trail.forEach(function(b){b.classList.remove('done');b.classList.add('on')});
+    window.scrollTo(0,0);
+    try{(window.dataLayer=window.dataLayer||[]).push({event:'expo_step',step:id})}catch(e){}
+  }
+  document.querySelectorAll('[data-back]').forEach(function(b){b.onclick=function(){if(hist.length)go(hist.pop(),false)}});
+  document.querySelectorAll('[data-path]').forEach(function(b){b.onclick=function(){st.path=b.dataset.path;go(st.path==='visitor'?'v1':'e1')}});
+
+  function watch(ids,btn,extra){
+    function chk(){$(btn).disabled=!(ids.every(function(i){return val(i).length>0})&&(!extra||extra()))}
+    ids.forEach(function(i){$(i).addEventListener('input',chk)});
+    return chk;
+  }
+  watch(['r1'],'v1n');
+  watch(['vname'],'v4n');
+  watch(['estall','ename'],'e1n');
+
+  document.querySelectorAll('.opts').forEach(function(g){
+    g.addEventListener('change',function(e){
+      g.querySelectorAll('.opt').forEach(function(o){o.classList.toggle('sel',o.querySelector('input').checked)});
+      st[g.dataset.group]=e.target.value;
+      var map={why:'v2n',past:'v3n',guess:'e2n'};$(map[g.dataset.group]).disabled=false;
+    });
+  });
+
+  $('v1n').onclick=function(){$('firstName').textContent=val('r1')||'the first one';go('v2')};
+  $('v2n').onclick=function(){go('v3')};
+  $('v3n').onclick=function(){go('v4')};
+
+  var whyText={taste:'They let me taste or try something',demo:'A live demo',sign:'Understood what they do in a second',person:'Someone warm and welcoming',offer:'An offer or giveaway',unsure:'Not sure, it just stayed'};
+  var insight={
+    taste:'You remember what you touch. Stalls that let people try leave the deepest trace.',
+    demo:'You remember what moves. A live demo beats a long brochure.',
+    sign:'You remember what is clear. One big idea beats ten small words.',
+    person:'You remember people. A warm hello is the cheapest brand there is.',
+    offer:'You remember a reason to act. But an offer fades fast if the brand behind it does not stay.',
+    unsure:'That is how a real trace works. It stays, and you can’t quite say why.'
+  };
+
+  $('v4n').onclick=function(){
+    var name=val('vname'),biz=val('vbiz');
+    var list=[val('r1'),val('r2'),val('r3')].filter(Boolean);
+    $('vrName').textContent=name?(name+', you remembered'):'You remembered';
+    $('vrList').innerHTML='';
+    list.forEach(function(s){var li=document.createElement('li');li.textContent=s;$('vrList').appendChild(li)});
+    $('vrInsight').textContent=insight[st.why]||insight.unsure;
+    $('vrBiz').textContent=biz?('Now the real question: what will people remember about '+biz+'?'):'Now the real question: what will people remember about your business?';
+    var msg='THADAMO Expo Trace (visitor)\n'+
+      'Name: '+name+(biz?'\nBusiness: '+biz:'')+
+      '\nI remember: '+list.map(function(s,i){return (i+1)+') '+s}).join('  ')+
+      '\nWhy #1 stayed: '+(whyText[st.why]||'')+
+      '\nI walk past when: '+(st.past||'')+
+      '\nPlease send me the Remembered 10 on Sunday.';
+    $('vrWa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+    go('vr');
+  };
+
+  $('e1n').onclick=function(){go('e2')};
+  $('e2n').onclick=function(){
+    var stall=val('estall'),name=val('ename');
+    $('erTitle').textContent=stall+': let’s find out.';
+    $('erText').textContent='Your guess: '+(st.guess||'').toLowerCase()+'. We’ll compare it with what visitors actually told us.';
+    var msg='THADAMO Expo Trace (exhibitor)\nStall: '+stall+'\nName: '+name+'\nMy guess: '+(st.guess||'')+'\nPlease send me my stall’s recall result after the expo.';
+    $('erWa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+    go('er');
+  };
+  ['vrWa','erWa'].forEach(function(id){$(id).addEventListener('click',function(){try{(window.dataLayer=window.dataLayer||[]).push({event:'expo_whatsapp',path:st.path})}catch(e){}})});
+})();
+</script>
+</body>
+</html>
