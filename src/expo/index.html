@@ -62,6 +62,7 @@ input[type=text]{width:100%;font:16px 'DM Sans',Arial,sans-serif;padding:14px 14
 .card li{counter-increment:s;display:flex;gap:12px;align-items:baseline;padding:10px 0;border-top:1px solid #34353B;font-size:17px}
 .card li::before{content:counter(s);font-family:'Fraunces',Georgia,serif;color:#EE5A3E;font-size:20px;width:18px}
 .insight{font-family:'Fraunces',Georgia,serif;font-size:21px;line-height:1.35;margin:22px 0 6px}
+.draw{margin:18px 0 0;padding:14px 16px;border-left:3px solid var(--verm);background:#FBF9F5;font-size:15.5px;line-height:1.5}
 .small{font-size:13.5px;color:var(--muted);line-height:1.5}
 .back{appearance:none;background:none;border:0;color:var(--muted);font:500 15px 'DM Sans',Arial,sans-serif;padding:8px 0;cursor:pointer;margin-top:10px}
 footer{margin-top:auto;padding-top:34px;font-size:13px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
@@ -84,6 +85,7 @@ footer a{color:var(--muted)}
     <h1>Which stalls will you <em>remember</em>?</h1>
     <p class="lead">A 2-minute trace game. Tell us what stayed with you today. On Sunday, see the 10 stalls the expo remembered.</p>
     <p class="ta">இன்று எந்த ஸ்டால்கள் உங்கள் நினைவில் நின்றன?</p>
+    <p class="draw"><b>Lucky draw:</b> 3 players win a free 30-minute brand session with THADAMO. Winners announced Sunday.</p>
     <div class="btns">
       <button class="btn" data-path="visitor">I'm visiting the expo</button>
       <button class="btn ghost" data-path="exhibitor">I have a stall here</button>
@@ -155,7 +157,7 @@ footer a{color:var(--muted)}
       <a class="btn wa" id="vrWa" href="#" target="_blank" rel="noopener">Send to THADAMO on WhatsApp</a>
       <a class="btn ghost" href="/check/?utm_source=expo&amp;utm_medium=game">Take the Trace Check for your business</a>
     </div>
-    <p class="small" style="margin-top:14px">Send it and we'll share the Remembered 10 with you on Sunday. Your answers reach THADAMO only if you send them, and we only ever share totals, never names.</p>
+    <p class="small" style="margin-top:14px">Send it to enter the lucky draw (3 free 30-minute brand sessions) and get the Remembered 10 on Sunday. Your answers reach THADAMO only if you send them, and we only ever share totals, never names.</p>
   </section>
 
   <!-- EXHIBITOR -->
@@ -270,7 +272,7 @@ footer a{color:var(--muted)}
       '\nI remember: '+list.map(function(s,i){return (i+1)+') '+s}).join('  ')+
       '\nWhy #1 stayed: '+(whyText[st.why]||'')+
       '\nI walk past when: '+(st.past||'')+
-      '\nPlease send me the Remembered 10 on Sunday.';
+      '\nPlease enter me in the lucky draw and send me the Remembered 10 on Sunday.';
     $('vrWa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
     go('vr');
   };
