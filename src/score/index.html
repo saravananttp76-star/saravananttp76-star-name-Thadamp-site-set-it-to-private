@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NLQFCNZ4');</script>
+<!-- End Google Tag Manager -->
+<meta name="theme-color" content="#17181C">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trace Score — How easy is your business to find? · THADAMO</title>
+<meta name="description" content="A free two-minute check for local businesses. Answer 10 questions, get a score out of 100 for how easily customers find, trust and remember you, and see the three things to fix first.">
+<meta property="og:title" content="Trace Score — How easy is your business to find?">
+<meta property="og:description" content="Free, 2 minutes, 10 questions. Your score out of 100 and the three fixes that matter most. By THADAMO, Chennai.">
+<meta property="og:image" content="https://thadamo.com/assets/og.png">
+<link rel="canonical" href="https://thadamo.com/score/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400..700;1,400..700&family=DM+Sans:wght@400;500;600&family=Noto+Sans+Tamil:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17181C;--paper:#F6F3EE;--raised:#ECE7DF;--verm:#E2452B;--verm-text:#C8361E;--verm-bright:#EE5A3E;--muted:#4A4A50;--rule:#D8D2C8;--dark-body:#C9C6BF}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+main{max-width:620px;margin:0 auto;padding:28px 20px 64px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:36px}
+.wm{display:inline-flex;align-items:baseline;font-weight:600;font-size:20px;letter-spacing:.22em;line-height:1;color:var(--ink);text-decoration:none}.wm i{font-style:normal;color:var(--verm);letter-spacing:0}
+.kick{font-weight:600;font-size:13px;letter-spacing:.18em;color:var(--verm-text);margin:0}
+h1{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:clamp(34px,8vw,44px);line-height:1.05;letter-spacing:-.02em;margin:14px 0 16px;text-wrap:balance}
+h2{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:28px;line-height:1.2;margin:0;text-wrap:balance}
+p{line-height:1.55}
+.lead{font-size:18px;color:var(--muted);margin:0 0 10px}
+.ta{font-family:'Noto Sans Tamil',sans-serif;font-size:15px;color:var(--muted);margin:0 0 22px}
+.meta{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin:0 0 30px}
+.live{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1.5px solid var(--rule);padding:12px 0;margin:0 0 18px;display:flex;align-items:center;gap:14px}
+.live b{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:34px;line-height:1;min-width:2.2ch;text-align:right}
+.live span{font-size:14px;color:var(--muted);white-space:nowrap}
+.dots{display:flex;gap:4px;margin-left:auto;flex:none}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--rule);transition:background .3s}
+.dots i.on{background:var(--ink)}
+.q{border-top:1.5px solid var(--rule);padding:20px 0 22px}
+.val{font-weight:600;font-size:13px;letter-spacing:.16em;color:var(--verm-text);margin:0 0 8px}
+.q h2{font-size:22px;line-height:1.3}
+.qta{font-family:'Noto Sans Tamil',sans-serif;font-size:15px;color:var(--muted);margin:6px 0 0}
+.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px}
+.opts button{appearance:none;border:1.5px solid var(--rule);background:#FBF9F5;color:var(--ink);font:500 16px 'DM Sans',Arial,sans-serif;border-radius:4px;min-height:52px;cursor:pointer}
+.opts button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.opts button:focus-visible,.btn:focus-visible{outline:3px solid var(--verm);outline-offset:3px}
+.btn{appearance:none;border:1.5px solid var(--ink);background:var(--ink);color:var(--paper);font:600 17px 'DM Sans',Arial,sans-serif;border-radius:4px;padding:16px 26px;min-height:52px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn.ghost{background:transparent;color:var(--ink)}
+.hidden{display:none}
+.score{display:flex;align-items:center;gap:24px;margin:16px 0 8px}
+.big{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:72px;line-height:1}
+.rows{display:grid;gap:12px;margin:26px 0 10px}
+.row{display:grid;grid-template-columns:7.2em minmax(0,1fr) 3.2em;gap:12px;align-items:center;font-size:15px}
+.bar{height:10px;background:var(--raised)}
+.bar i{display:block;height:100%;background:var(--ink);transition:width .4s}
+.bar i.low{background:var(--verm)}
+.row span:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.card{background:var(--ink);color:var(--paper);padding:24px;margin:20px 0}
+.card .val{color:var(--verm-bright)}
+.card h2{color:var(--paper);font-size:24px}
+.card p{margin:8px 0 0;color:var(--dark-body)}
+.actions{display:flex;flex-direction:column;gap:12px;margin-top:22px}
+.small{font-size:13px;color:var(--muted)}
+.small a{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NLQFCNZ4" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<main>
+  <div class="top">
+    <a class="wm" href="/" aria-label="THADAMO home">THADAMO<i aria-hidden="true">.</i></a>
+    <p class="kick">TRACE SCORE</p>
+  </div>
+
+  <p class="kick">FREE · 2 MINUTES · 10 QUESTIONS</p>
+  <h1>How easy is your business to find, trust and remember?</h1>
+  <p class="lead">Answer 10 quick questions and get a score out of 100, plus the three things to fix first.</p>
+  <p class="ta" lang="ta">உங்கள் வணிகத்தை வாடிக்கையாளர்கள் எவ்வளவு எளிதாகக் கண்டுபிடிக்கிறார்கள்? 2 நிமிடத்தில் தெரிந்துகொள்ளுங்கள்.</p>
+  <div class="meta"><span>No sign-up</span><span>Your answers stay on your phone</span><span>Found · Seen · Trusted · Talked to · Remembered</span></div>
+
+  <div class="live" aria-live="polite"><b id="num">0</b><span id="prog">/ 100 · 0 of 10 done</span><div class="dots" id="dots" aria-hidden="true"></div></div>
+  <div id="qs"></div>
+
+  <section id="result" class="hidden" aria-live="polite">
+    <p class="kick" style="margin-top:28px">YOUR TRACE SCORE</p>
+    <div class="score"><span class="big" id="rScore"></span><div><h2 id="rBand"></h2><p class="small" id="rBandText" style="margin:6px 0 0"></p></div></div>
+    <div class="rows" id="rows"></div>
+    <h2 style="margin-top:30px">Fix these three first</h2>
+    <div id="fixes"></div>
+    <h2>Want THADAMO to fix them for you?</h2>
+    <p class="lead" style="margin-top:10px">Send your score on WhatsApp. We'll reply with a short plan in Tamil or English. We only message you after you write to us.</p>
+    <div class="actions">
+      <a class="btn" id="wa" href="https://wa.me/919962088288">Send my score on WhatsApp</a>
+      <button class="btn ghost" type="button" id="copy">Copy my result</button>
+      <button class="btn ghost" type="button" id="again">Take it again</button>
+    </div>
+    <p class="small" id="copied" aria-live="polite"></p>
+    <p class="small">WhatsApp: +91 99620 88288 · Email: <a href="mailto:hello@thadamo.com">hello@thadamo.com</a>. This score is a self-check based on your own answers. It is not a Google ranking. Want to know what customers remember about you? Try the <a href="/check/">Trace Check</a>.</p>
+  </section>
+</main>
+
+<script>
+(function(){
+const T={found:'Found',seen:'Seen',trusted:'Trusted',talk:'Talked to',remember:'Remembered'};
+const Q=[
+ ['found','Is your business on Google Maps with the right name, category and opening hours?','கூகுள் மேப்ஸில் சரியான பெயர், வகை, நேரத்துடன் உங்கள் தொழில் இருக்கிறதா?'],
+ ['found','Are your phone number and map pin correct, so customers can call you or get directions?','தொலைபேசி எண்ணும் வரைபடக் குறியும் சரியாக உள்ளனவா?'],
+ ['seen','Have you added new photos to your Google profile in the last 30 days?','கடந்த 30 நாட்களில் கூகுள் சுயவிவரத்தில் புதிய படங்கள் சேர்த்தீர்களா?'],
+ ['seen','Have you posted an offer or update on Google or Instagram in the last 30 days?','கடந்த 30 நாட்களில் ஏதேனும் சலுகை அல்லது செய்தி பதிவிட்டீர்களா?'],
+ ['trusted','Is your Google rating 4.3 stars or higher?','உங்கள் கூகுள் மதிப்பீடு 4.3 நட்சத்திரம் அல்லது அதற்கு மேலா?'],
+ ['trusted','Do you have more than 25 Google reviews, and do you reply to them?','25-க்கும் மேற்பட்ட மதிப்புரைகள் உள்ளனவா, அவற்றுக்குப் பதில் அளிக்கிறீர்களா?'],
+ ['talk','Do you use WhatsApp Business with a catalogue or price list?','பட்டியல் அல்லது விலைப் பட்டியலுடன் WhatsApp Business பயன்படுத்துகிறீர்களா?'],
+ ['talk','Do you reply to new enquiries within an hour during working hours?','புதிய விசாரணைகளுக்கு ஒரு மணி நேரத்துக்குள் பதில் அளிக்கிறீர்களா?'],
+ ['remember','Do you use the same logo and colours everywhere: board, bills, WhatsApp and Instagram?','பலகை, பில், WhatsApp, Instagram எங்கும் ஒரே லோகோ, நிறங்களா?'],
+ ['remember','Could a customer say in one line why they should choose you?','உங்களை ஏன் தேர்வு செய்ய வேண்டும் என்று வாடிக்கையாளர் ஒரே வரியில் சொல்ல முடியுமா?']
+];
+const FIX={
+ found:['Get found on Google','Claim and check your Google Business Profile: exact name, main category, hours, phone and map pin. Customers who can’t find you go to the shop next door.'],
+ seen:['Stay visible every week','Add 3 real photos and 1 post to Google every week: your counter, team, a product or an offer. Recent activity shows Google and customers that you’re open.'],
+ trusted:['Build trust with reviews','Put a QR review card at the counter and ask every happy customer to scan it. Reply to every review within a day, in the customer’s language.'],
+ talk:['Answer every enquiry fast','Set up WhatsApp Business with a greeting, quick replies and a catalogue, so every enquiry gets an answer in minutes, even on busy days.'],
+ remember:['Be easy to remember','Pick one logo, two colours and one line that says why you’re different. Use them on your board, bills, WhatsApp and posts.']
+};
+const VAL={Yes:10,Partly:5,No:0};
+const $=id=>document.getElementById(id);
+let A=new Array(10).fill(null),sent=false;
+try{const s=JSON.parse(localStorage.getItem('thadamoTraceScore')||'null');if(Array.isArray(s)&&s.length===10)A=s}catch(e){}
+$('qs').innerHTML=Q.map((q,i)=>`<div class="q"><p class="val">${(i+1)} OF 10 · ${T[q[0]].toUpperCase()}</p><h2 id="q${i}">${q[1]}</h2><p class="qta" lang="ta">${q[2]}</p><div class="opts" role="group" aria-labelledby="q${i}">${['Yes','Partly','No'].map(o=>`<button type="button" data-i="${i}" data-o="${o}" aria-pressed="${A[i]===o}">${o}</button>`).join('')}</div></div>`).join('');
+$('qs').addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;const i=+b.dataset.i;A[i]=b.dataset.o;b.parentElement.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));try{localStorage.setItem('thadamoTraceScore',JSON.stringify(A))}catch(err){}render(true)});
+function parts(){const p={};for(const k in T)p[k]=0;Q.forEach((q,i)=>{if(A[i])p[q[0]]+=VAL[A[i]]});return p}
+let res=null;
+function render(fromClick){
+ const p=parts(),tot=Object.values(p).reduce((a,b)=>a+b,0),n=A.filter(Boolean).length;
+ $('num').textContent=tot;$('prog').textContent='/ 100 · '+n+' of 10 done';
+ $('dots').innerHTML=A.map(a=>`<i class="${a?'on':''}"></i>`).join('');
+ if(n<10){$('result').classList.add('hidden');return}
+ const weak=Object.keys(T).sort((a,b)=>p[a]-p[b]).slice(0,3);
+ const band=tot>=80?['A strong trace','Customers find and trust you. Keep it fresh every week.']:tot>=55?['A trace in parts','You’re visible, but some customers slip away to others nearby.']:['A faint trace','Customers struggle to find or trust you online. Simple fixes will help a lot.'];
+ $('rScore').textContent=tot;$('rBand').textContent=band[0];$('rBandText').textContent=band[1];
+ $('rows').innerHTML=Object.keys(T).map(k=>`<div class="row"><span>${T[k]}</span><span class="bar"><i class="${weak.includes(k)?'low':''}" style="width:${p[k]*5}%"></i></span><span>${p[k]}/20</span></div>`).join('');
+ $('fixes').innerHTML=weak.map((k,j)=>`<div class="card"><p class="val">FIX ${j+1} · ${T[k].toUpperCase()} · ${p[k]}/20</p><h2>${FIX[k][0]}</h2><p>${FIX[k][1]}</p></div>`).join('');
+ res={tot,band:band[0],weak,p};
+ $('wa').href='https://wa.me/919962088288?text='+encodeURIComponent(msg());
+ const wasHidden=$('result').classList.contains('hidden');
+ $('result').classList.remove('hidden');
+ if(fromClick&&wasHidden)$('result').scrollIntoView({behavior:'smooth',block:'start'});
+ if(fromClick&&!sent){sent=true;window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'trace_score_complete',trace_score:tot,trace_band:band[0],trace_weakest:T[weak[0]]})}
+}
+function msg(){return 'Vanakkam THADAMO! I took the Trace Score.\nScore: '+res.tot+'/100 ('+res.band+')\n'+Object.keys(T).map(k=>T[k]+' '+res.p[k]+'/20').join(' · ')+'\nFix first: '+res.weak.map(k=>T[k]).join(', ')+'\nPlease send my 3 fixes.'}
+$('copy').addEventListener('click',()=>{if(!res)return;const t=msg();
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(()=>{$('copied').textContent='Copied. Paste it anywhere.'},()=>{$('copied').textContent='Copy was blocked here. Use the WhatsApp button instead.'})}
+ else{$('copied').textContent='Copy is not available here. Use the WhatsApp button instead.'}});
+$('again').addEventListener('click',()=>{A=new Array(10).fill(null);sent=false;try{localStorage.removeItem('thadamoTraceScore')}catch(e){}$('qs').querySelectorAll('button[data-i]').forEach(b=>b.setAttribute('aria-pressed','false'));$('copied').textContent='';render(false);window.scrollTo(0,0)});
+render(false);
+})();
+</script>
+<script src="/assets/track.js" defer></script>
+</body>
+</html>
