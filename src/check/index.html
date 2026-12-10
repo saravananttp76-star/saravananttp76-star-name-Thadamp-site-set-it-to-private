@@ -160,7 +160,7 @@ function result(){
   window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'trace_check_complete',trace_score:tot,trace_band:band[0],trace_focus:q.L+' '+q.v});
 }
 function msg(){const r=window._res;const nm=$('nm').value.trim(),bz=$('biz').value.trim();
-  return 'Vanakkam THADAMO! I took the Trace Check.\nScore: '+r.tot+'/21 ('+r.band+')\n'+Q.map((q,j)=>q.L+' '+r.scores[j]).join(' · ')+'\nMy one moment: '+r.letter+' for '+r.v.toLowerCase()+(nm?'\nName: '+nm:'')+(bz?'\nBusiness: '+bz:'')+'\nI would like a free trace conversation.';}
+  return 'Vanakkam THADAMO! I took the Trace Check.\nTrace Memory: '+r.tot+'/21 ('+r.band+')\n'+Q.map((q,j)=>q.L+' '+r.scores[j]).join(' · ')+'\nMy one moment: '+r.letter+' for '+r.v.toLowerCase()+(nm?'\nName: '+nm:'')+(bz?'\nBusiness: '+bz:'')+'\nI would like a free trace conversation.';}
 function updateWa(){$('wa').href='https://wa.me/919962088288?text='+encodeURIComponent(msg());}
 $('nm').addEventListener('input',updateWa); $('biz').addEventListener('input',updateWa);
 $('start').addEventListener('click',()=>{i=0;render();show('quiz');});
